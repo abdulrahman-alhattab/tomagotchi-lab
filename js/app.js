@@ -72,4 +72,4 @@ function playBtnClick() {
 document.querySelector('#play').addEventListener('click', playBtnClick)
 // document.querySelector('#feed').addEventListener('click', playBtnClick);
 // document.querySelector('#sleep').addEventListener('click', playBtnClick);
-document.querySelector('#restart').addEventListener('click', playBtnClick)
+document.querySelector('#restart').addEventListener('\oclick', playBtnClick)
