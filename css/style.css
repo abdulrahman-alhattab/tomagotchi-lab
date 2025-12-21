@@ -79,3 +79,7 @@ button:active {
 .hidden {
   visibility: hidden;
 }
+
+#trending {
+  display: flex;
+}
