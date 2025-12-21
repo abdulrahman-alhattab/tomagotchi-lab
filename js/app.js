@@ -68,8 +68,23 @@ function playBtnClick() {
   render()
 }
 
+function feedBtnClick() {
+  state.boredom = 0
+  state.hunger = 0
+  state.sleepiness = 0
+  render()
+}
+
+function sleepBtnClick() {
+  state.boredom = 0
+  state.hunger = 0
+  state.sleepiness = 0
+  render()
+}
 // /*----------------------------- Event Listeners -----------------------------*/
 document.querySelector('#play').addEventListener('click', playBtnClick)
+document.querySelector('#feed').addEventListener('click', feedBtnClick)
+document.querySelector('#sleep').addEventListener('click', sleepBtnClick)
 // document.querySelector('#feed').addEventListener('click', playBtnClick);
 // document.querySelector('#sleep').addEventListener('click', playBtnClick);
 document.querySelector('#restart').addEventListener('\oclick', playBtnClick)
